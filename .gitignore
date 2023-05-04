@@ -8,10 +8,10 @@ src/@next/Icon/components
 .out
 .DS_Store
 flow-typed
-.vscode
 .idea
 coverage
 /storybook-static/
 /test-results/
 /playwright-report/
 /playwright/.cache/
+config.bat
